@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulir pendaftaran pemain LAH SMP Minecraft.">
+  <title>Pendaftaran | LAH SMP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">L</span>
+      <span>LAH <b>SMP</b><small>MINECRAFT COMMUNITY</small></span>
+    </a>
+    <a class="discord-link" href="#daftar">Daftar Sekarang <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> OPEN MEMBER REGISTRATION</div>
+        <h1>Petualangan baru<br>dimulai <em>di sini.</em></h1>
+        <p class="hero-desc">Bangun cerita, temukan teman, dan jadilah bagian dari komunitas <strong>LAH SMP</strong>. Isi formulir pendaftaran untuk bergabung!</p>
+        <div class="hero-points">
+          <span>✦ Komunitas seru</span>
+          <span>✦ Survival multiplayer</span>
+          <span>✦ Event bersama</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi dunia Minecraft">
+        <div class="sun"></div>
+        <div class="mountain mountain-back"></div>
+        <div class="mountain mountain-front"></div>
+        <div class="block-house"><div class="roof"></div><div class="window"></div><div class="door"></div></div>
+        <div class="tree tree-one"><i></i><b></b></div>
+        <div class="tree tree-two"><i></i><b></b></div>
+        <div class="grass"></div>
+        <div class="art-label">YOUR NEXT CHAPTER</div>
+      </div>
+    </section>
+
+    <section class="content-grid" id="daftar">
+      <aside class="info-panel">
+        <div class="section-kicker">WELCOME TO THE SERVER</div>
+        <h2>Kenali<br><span>LAH SMP</span></h2>
+        <p>Server Minecraft untuk bermain, berkreasi, dan berkembang bersama pemain lainnya.</p>
+        <div class="info-divider"></div>
+        <div class="info-row"><span class="info-icon">⚒</span><div><b>Mode permainan</b><small>Survival Multiplayer</small></div></div>
+        <div class="info-row"><span class="info-icon">⌂</span><div><b>Komunitas</b><small>Bangun dan bermain bersama</small></div></div>
+        <div class="info-row"><span class="info-icon">✦</span><div><b>Kesempatan</b><small>Ikuti event dan kegiatan server</small></div></div>
+        <div class="notice"><b>Catatan</b><br>Pastikan username Minecraft kamu benar dan bisa dihubungi oleh admin.</div>
+      </aside>
+
+      <section class="form-card">
+        <div class="form-heading">
+          <div><div class="section-kicker">PLAYER APPLICATION</div><h2>Formulir Pendaftaran</h2></div>
+          <span class="step-pill">01 / 01</span>
+        </div>
+        <p class="form-subtitle">Lengkapi data berikut. Kolom bertanda <i>*</i> wajib diisi.</p>
+
+        <form id="registrationForm" novalidate>
+          <div class="field-row">
+            <label>Nama panggilan <i>*</i><input name="nickname" type="text" placeholder="Nama yang ingin dipakai" minlength="2" maxlength="24" required></label>
+            <label>Umur <i>*</i><input name="age" type="number" placeholder="Contoh: 16" min="10" max="99" required></label>
+          </div>
+          <label>Username Minecraft <i>*</i><input name="minecraft" type="text" placeholder="Username Java / Bedrock" minlength="3" maxlength="16" pattern="[A-Za-z0-9_]+" required><small class="hint">Gunakan username Minecraft, bukan nama panggilan.</small></label>
+          <label>Platform <i>*</i>
+            <select name="platform" required>
+              <option value="">Pilih platform</option>
+              <option>Java Edition</option>
+              <option>Bedrock Edition</option>
+              <option>Java & Bedrock</option>
+            </select>
+          </label>
+          <label>Kontak Discord <i>*</i><input name="discord" type="text" placeholder="Contoh: username Discord" minlength="2" maxlength="40" required></label>
+          <label>Alasan ingin bergabung <i>*</i><textarea name="reason" rows="4" placeholder="Ceritakan singkat alasan kamu ingin bergabung..." minlength="10" maxlength="500" required></textarea><small class="hint">Minimal 10 karakter.</small></label>
+          <label class="checkline"><input type="checkbox" name="agree" required><span>Saya bersedia mengikuti peraturan server LAH SMP. <i>*</i></span></label>
+          <button class="submit-btn" type="submit">Kirim Pendaftaran <span>→</span></button>
+          <p class="privacy">Data pada demo ini hanya disimpan di browser perangkat ini. Untuk pendaftaran online sungguhan, hubungkan formulir ke backend atau database.</p>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer><span>© 2026 LAH SMP</span><span>PLAY • BUILD • SURVIVE</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
