@@ -1,0 +1,19 @@
+{
+  "name": "lah-smp-discord-registration-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAH SMP website registration integrated with a Discord moderation bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
